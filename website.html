@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhumika Patidar — Portfolio</title>
+  <meta name="description" content="Portfolio of Bhumika Patidar, a B.Tech CSE student focused on data analytics, Python, and student-centered tech projects." />
+  <meta name="theme-color" content="#0f766e" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&f[]=boska@400,500,700&display=swap" rel="stylesheet">
+  <style>
+    :root,[data-theme="light"]{
+      --text-xs:clamp(.75rem,.7rem + .25vw,.875rem);
+      --text-sm:clamp(.875rem,.8rem + .35vw,1rem);
+      --text-base:clamp(1rem,.95rem + .25vw,1.125rem);
+      --text-lg:clamp(1.125rem,1rem + .75vw,1.5rem);
+      --text-xl:clamp(1.35rem,1.1rem + 1vw,1.95rem);
+      --text-2xl:clamp(1.9rem,1.1rem + 2vw,3.2rem);
+      --text-hero:clamp(2.45rem,1rem + 4.8vw,4.9rem);
+      --space-1:.25rem;--space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-5:1.25rem;--space-6:1.5rem;--space-8:2rem;--space-10:2.5rem;--space-12:3rem;--space-16:4rem;--space-20:5rem;--space-24:6rem;--space-32:8rem;
+      --color-bg:#dde6e1;--color-surface:#e6ede8;--color-surface-2:#f0f5f1;--color-surface-offset:#d3ddd7;--color-surface-dynamic:#c6d1cb;--color-divider:#b8c4bd;--color-border:oklch(from #23312b l c h / .14);
+      --color-text:#1e2a25;--color-text-muted:#4f6259;--color-text-faint:#78877f;--color-text-inverse:#f4faf7;
+      --color-primary:#2f6f67;--color-primary-hover:#255953;--color-primary-highlight:#cfe4dd;--color-secondary:#8a5a44;--color-secondary-soft:#dcc8bc;
+      --radius-sm:.5rem;--radius-md:.85rem;--radius-lg:1.25rem;--radius-xl:1.75rem;--radius-full:999px;
+      --shadow-sm:0 2px 8px rgba(27,24,19,.05);--shadow-md:0 10px 30px rgba(27,24,19,.08);--shadow-lg:0 18px 60px rgba(27,24,19,.12);
+      --font-display:'Boska', Georgia, serif;--font-body:'Satoshi', Inter, sans-serif;
+      --content-default:1120px;
+      --grid-line:rgba(30,42,37,.05);
+    }
+    [data-theme="dark"]{
+      --color-bg:#161412;--color-surface:#1d1a17;--color-surface-2:#25211d;--color-surface-offset:#201d19;--color-surface-dynamic:#2b2723;--color-divider:#322d28;--color-border:oklch(from #efe7db l c h / .12);
+      --color-text:#efe7db;--color-text-muted:#b8aea2;--color-text-faint:#7e7469;--color-text-inverse:#161412;
+      --color-primary:#58a79f;--color-primary-hover:#7bbeb7;--color-primary-highlight:#213633;--color-secondary:#f1a95f;--color-secondary-soft:#3a2b1b;
+      --shadow-sm:0 2px 8px rgba(0,0,0,.18);--shadow-md:0 12px 36px rgba(0,0,0,.24);--shadow-lg:0 18px 60px rgba(0,0,0,.32);
+      --grid-line:rgba(239,231,219,.06);
+    }
+    *,:before,:after{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:none;text-size-adjust:none}
+    body{margin:0;min-height:100vh;font-family:var(--font-body);font-size:var(--text-base);line-height:1.65;background:
+      linear-gradient(180deg,transparent,transparent),
+      linear-gradient(90deg,var(--grid-line) 1px,transparent 1px),
+      linear-gradient(var(--grid-line) 1px,transparent 1px),
+      var(--color-bg);
+      background-size:auto,44px 44px,44px 44px,auto;color:var(--color-text)}
+    img,svg{display:block;max-width:100%}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .skip-link{position:absolute;left:var(--space-4);top:-40px;background:var(--color-primary);color:var(--color-text-inverse);padding:var(--space-3) var(--space-4);border-radius:var(--radius-full);z-index:200}
+    .skip-link:focus{top:var(--space-4)}
+    .container{width:min(calc(100% - 2rem),var(--content-default));margin-inline:auto}
+    .site-header{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--color-bg) 78%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--color-border)}
+    .site-header-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);padding:var(--space-4) 0}
+    .brand{display:flex;align-items:center;gap:var(--space-3);font-size:var(--text-sm);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+    .brand-mark{width:2.5rem;height:2.5rem;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--color-primary-highlight),var(--color-surface-2));border:1px solid var(--color-border)}
+    .brand-mark svg{width:1.4rem;height:1.4rem;color:var(--color-primary)}
+    .nav{display:flex;gap:var(--space-4);align-items:center;flex-wrap:wrap;justify-content:flex-end}
+    .nav a,.theme-toggle{min-height:44px;display:inline-flex;align-items:center;padding:0 var(--space-3);border-radius:var(--radius-full);font-size:var(--text-sm)}
+    .nav a:hover,.theme-toggle:hover{background:var(--color-surface-offset)}
+    .theme-toggle{border:1px solid var(--color-border);background:var(--color-surface);color:var(--color-text)}
+    main{overflow:hidden}
+    section{padding:clamp(var(--space-12),9vw,var(--space-24)) 0}
+    .hero{padding-top:var(--space-16)}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:var(--space-8);align-items:end}
+    .eyebrow{display:inline-flex;align-items:center;gap:.55rem;padding:.45rem .9rem;border-radius:var(--radius-full);background:var(--color-primary-highlight);color:var(--color-primary);font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.12em;font-weight:700}
+    .eyebrow:before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--color-primary)}
+    h1,h2,h3{margin:0;line-height:1.08}
+    h1{font-family:var(--font-display);font-size:var(--text-hero);max-width:11ch;letter-spacing:-.025em}
+    h2{font-family:var(--font-display);font-size:var(--text-2xl);margin-bottom:var(--space-5)}
+    h3{font-size:var(--text-lg);margin-bottom:var(--space-3)}
+    .lead{font-size:var(--text-lg);max-width:34rem;color:var(--color-text-muted);margin:var(--space-6) 0 var(--space-8)}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:var(--space-3)}
+    .btn{min-height:48px;padding:.85rem 1.2rem;border-radius:var(--radius-full);display:inline-flex;align-items:center;gap:.6rem;border:1px solid transparent;font-weight:700}
+    .btn-primary{background:var(--color-primary);color:var(--color-text-inverse);box-shadow:var(--shadow-md)}
+    .btn-primary:hover{background:var(--color-primary-hover)}
+    .btn-secondary{border-color:var(--color-border);background:var(--color-surface);color:var(--color-text)}
+    .hero-card{position:relative;padding:var(--space-8);background:linear-gradient(180deg,var(--color-surface),var(--color-surface-2));border:1px solid var(--color-border);border-radius:var(--radius-xl);box-shadow:var(--shadow-lg);isolation:isolate}
+    .hero-card:before{content:"";position:absolute;inset:auto -12% -14% auto;width:14rem;height:14rem;background:radial-gradient(circle,var(--color-secondary-soft),transparent 70%);z-index:-1;filter:blur(4px)}
+    .stat-stack{display:grid;gap:var(--space-4);margin-top:var(--space-6)}
+    .stat{padding:var(--space-4);border-radius:var(--radius-lg);background:var(--color-surface-offset);border:1px solid var(--color-border)}
+    .stat strong{display:block;font-size:var(--text-xl);font-family:var(--font-display)}
+    .section-head{display:grid;grid-template-columns:.9fr 1.1fr;gap:var(--space-8);margin-bottom:var(--space-10);align-items:end}
+    .section-head p{color:var(--color-text-muted);max-width:42rem}
+    .grid-2,.grid-3{display:grid;gap:var(--space-5)}
+    .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .card{padding:var(--space-6);background:color-mix(in srgb,var(--color-surface) 88%, transparent);border:1px solid var(--color-border);border-radius:var(--radius-xl);box-shadow:var(--shadow-sm)}
+    .card p,.timeline p,.mini{color:var(--color-text-muted)}
+    .timeline{display:grid;gap:var(--space-4)}
+    .timeline-item{display:grid;grid-template-columns:auto 1fr;gap:var(--space-4);padding:var(--space-5);background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg)}
+    .timeline-dot{width:1rem;height:1rem;border-radius:50%;margin-top:.45rem;background:var(--color-primary);box-shadow:0 0 0 6px color-mix(in srgb,var(--color-primary) 16%, transparent)}
+    .pill-wrap{display:flex;flex-wrap:wrap;gap:var(--space-3)}
+    .pill{padding:.7rem 1rem;border-radius:var(--radius-full);border:1px solid var(--color-border);background:var(--color-surface-2);font-size:var(--text-sm);font-weight:700}
+    .project-feature{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--space-6);align-items:stretch}
+    .project-panel{padding:var(--space-8);border-radius:var(--radius-xl);background:linear-gradient(135deg,color-mix(in srgb,var(--color-primary-highlight) 70%, var(--color-surface)),var(--color-surface-2));border:1px solid var(--color-border);min-height:100%}
+    .project-outline{display:grid;gap:var(--space-4);padding:var(--space-8);border-radius:var(--radius-xl);background:var(--color-surface);border:1px dashed color-mix(in srgb,var(--color-primary) 35%, var(--color-border))}
+    .quote{font-family:var(--font-display);font-size:var(--text-xl);padding:var(--space-8);background:var(--color-surface-offset);border-radius:var(--radius-xl);border:1px solid var(--color-border)}
+    .contact-card{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--space-6);padding:var(--space-8);background:linear-gradient(160deg,var(--color-surface),var(--color-surface-offset));border:1px solid var(--color-border);border-radius:calc(var(--radius-xl) + .35rem);box-shadow:var(--shadow-md)}
+    .contact-list{display:grid;gap:var(--space-4)}
+    .contact-item{padding:var(--space-4);border-radius:var(--radius-lg);background:var(--color-surface-2);border:1px solid var(--color-border)}
+    .mini{font-size:var(--text-sm)}
+    footer{padding:var(--space-10) 0 var(--space-16);color:var(--color-text-muted)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:none}
+    @media (max-width: 980px){
+      .hero-grid,.section-head,.project-feature,.contact-card,.grid-2,.grid-3{grid-template-columns:1fr}
+      h1{max-width:12ch}
+      .site-header-inner{align-items:flex-start;flex-direction:column}
+      .nav{justify-content:flex-start}
+    }
+    @media (max-width: 640px){
+      body{background-size:auto,28px 28px,28px 28px,auto}
+      .container{width:min(calc(100% - 1.2rem),var(--content-default))}
+      .hero-card,.project-panel,.project-outline,.contact-card,.quote,.card{padding:var(--space-5)}
+      .btn{width:100%;justify-content:center}
+      .hero-actions{flex-direction:column}
+      .timeline-item{grid-template-columns:1fr}
+      .timeline-dot{margin-top:0}
+    }
+    @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a href="#top" class="brand" aria-label="Bhumika Patidar home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 46V18H34.5C42.2 18 47 22 47 28.2C47 33 43.9 36.1 38.9 37.2L47.8 46H39.8L32 38.2H25.2V46H18Z" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M25 25.5H33.5C36.6 25.5 39 27.1 39 30.6C39 34 36.6 35.6 33.5 35.6H25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        Bhumika Patidar
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#project">Project</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+          <span aria-hidden="true">◐</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="reveal visible">
+          <span class="eyebrow">Data analytics focused • B.Tech CSE student</span>
+          <h1>Turning student ambition into insight-led digital work.</h1>
+          <p class="lead">I’m Bhumika Patidar, a Computer Science student building my path in data analytics, Python, and education-focused problem solving. I care about practical learning, clean design thinking, and projects that help people choose better futures.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:bhumikapatidar1702@gmail.com">Let’s connect</a>
+            <a class="btn btn-secondary" href="#project">View featured project</a>
+          </div>
+        </div>
+        <aside class="hero-card reveal" aria-label="Profile highlights">
+          <p class="mini">Current direction</p>
+          <h2 style="font-size:var(--text-xl);margin-top:.35rem;">Building a portfolio around analytics, learning, and purposeful tech.</h2>
+          <div class="stat-stack">
+            <div class="stat">
+              <span class="mini">Specialization</span>
+              <strong>CSE</strong>
+              <span class="mini">B.Tech student at AITR, Indore</span>
+            </div>
+            <div class="stat">
+              <span class="mini">Core tools</span>
+              <strong>Python + C/C++</strong>
+              <span class="mini">with growing interest in Excel, reporting, and data modeling</span>
+            </div>
+            <div class="stat">
+              <span class="mini">Strengths</span>
+              <strong>Independent learner</strong>
+              <span class="mini">eager to learn, creative, and project-oriented</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">About me</span>
+            <h2>A thoughtful learner with a builder’s mindset.</h2>
+          </div>
+          <p>I want to build a career in data analytics by using data to generate meaningful insights for better decision-making. Alongside academics, I have explored web development, database and ER design, technical writing, and creative design work for student projects.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <h3>What I’m aiming for</h3>
+            <p>A strong foundation in analytics, reporting, and applied technology that can solve real student or business problems.</p>
+          </article>
+          <article class="card reveal">
+            <h3>How I work</h3>
+            <p>With curiosity, consistency, and a willingness to learn by doing — from coursework to independent project contribution.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Beyond academics</h3>
+            <p>I enjoy drawing, dance, teamwork activities, and taking part in volunteering and school-level competitions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Academic path</span>
+            <h2>Learning through coursework, discipline, and steady growth.</h2>
+          </div>
+          <p>My education reflects a developing technical journey, beginning with school achievements and continuing into engineering studies focused on computer science.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div>
+              <h3>B.Tech in Computer Science Engineering</h3>
+              <p>AITR, Indore • Affiliated to RGPV Bhopal • 2023–2027</p>
+              <p>Current aggregate: 6.04 CGPA, with growing focus on analytics, databases, and practical technical projects.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div>
+              <h3>Higher Secondary Certificate</h3>
+              <p>Sun Shine H.S. School • MP Board • 2023</p>
+              <p>Scored 68.8% and built the discipline that supported my transition into engineering studies.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div>
+              <h3>Secondary School Certificate</h3>
+              <p>Patra Gurukul International School • CBSE • 2021</p>
+              <p>Scored 74.4% and remained active in academics, sports, and co-curricular activities.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Capabilities</span>
+            <h2>Technical skills with room to grow and the attitude to keep improving.</h2>
+          </div>
+          <p>My current toolkit is rooted in programming fundamentals and supported by an interest in Excel, data handling, reporting, and database design.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card reveal">
+            <h3>Technical stack</h3>
+            <div class="pill-wrap">
+              <span class="pill">C / C++</span>
+              <span class="pill">Python</span>
+              <span class="pill">MS Excel</span>
+              <span class="pill">Database Design</span>
+              <span class="pill">Data Modeling</span>
+              <span class="pill">Technical Writing</span>
+            </div>
+          </article>
+          <article class="card reveal">
+            <h3>Personal strengths</h3>
+            <div class="pill-wrap">
+              <span class="pill">Independent</span>
+              <span class="pill">Eager to learn</span>
+              <span class="pill">Creative thinking</span>
+              <span class="pill">Volunteer spirit</span>
+              <span class="pill">Academic consistency</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="project">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Featured work</span>
+            <h2>NextStep — helping students take the right step ahead.</h2>
+          </div>
+          <p>This project reflects my interest in combining education and technology to make career choices more accessible for students at the secondary level.</p>
+        </div>
+        <div class="project-feature">
+          <article class="project-panel reveal">
+            <h3>Project vision</h3>
+            <p>NextStep was designed to support students through AI-based counselling, aptitude testing, and a clearer understanding of career paths. The idea was to make guidance more reachable and structured for young learners.</p>
+            <div class="pill-wrap" style="margin-top:var(--space-5)">
+              <span class="pill">Student guidance</span>
+              <span class="pill">AI-based counselling</span>
+              <span class="pill">Aptitude test</span>
+              <span class="pill">Career path support</span>
+            </div>
+          </article>
+          <aside class="project-outline reveal">
+            <h3>My role</h3>
+            <p>Technical writing, diagrams, and overall design contribution.</p>
+            <h3>Timeline</h3>
+            <p>25 August 2025 — February 2026</p>
+            <h3>Why it matters</h3>
+            <p>It shows my ability to contribute not only to technical structure, but also to clarity, communication, and user-centered presentation.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="grid-2">
+          <div class="quote reveal">“I’m interested in technology that helps people make better choices — especially when the right information can change a student’s future.”</div>
+          <div class="grid-2">
+            <article class="card reveal">
+              <h3>Activities</h3>
+              <p>Volunteer at Vidyarthi Vikas Manch Samiti and Bhartiya Sanskrit Gyan Pariksha, with active participation in dance and sports.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Achievements</h3>
+              <p>School-level awards in dance, PT display, chess, high jump, dodge ball, olympiad participation, abacus merit recognition, and a college kho-kho team winner achievement with certificate and trophy.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Certifications</h3>
+              <p>Introduction to MS Excel and Introduction to Generative AI Studio, both earned in November 2025.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Languages</h3>
+              <p>Hindi and English, with Hindi as my mother tongue.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <span class="eyebrow">Contact</span>
+            <h2>Let’s build something meaningful.</h2>
+            <p class="lead" style="margin-top:var(--space-4)">I’m open to learning opportunities, student collaborations, internships, and projects related to data analytics, education technology, and software development basics.</p>
+          </div>
+          <div class="contact-list">
+            <a class="contact-item" href="mailto:bhumikapatidar1702@gmail.com">
+              <strong>Email</strong>
+              <div class="mini">bhumikapatidar1702@gmail.com</div>
+            </a>
+            <a class="contact-item" href="http://www.linkedin.com/in/bhumika-patidar-006862368" target="_blank" rel="noopener noreferrer">
+              <strong>LinkedIn</strong>
+              <div class="mini">linkedin.com/in/bhumika-patidar-006862368</div>
+            </a>
+            <div class="contact-item">
+              <strong>Base location</strong>
+              <div class="mini">Indore / Madhya Pradesh, India</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Designed as a personal student portfolio with an editorial-style layout, warm surfaces, and a calm analytics-inspired visual identity.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const html=document.documentElement;
+      const toggle=document.querySelector('[data-theme-toggle]');
+      let theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+      html.setAttribute('data-theme',theme);
+      const setLabel=()=>toggle.setAttribute('aria-label','Switch to '+(theme==='dark'?'light':'dark')+' mode');
+      setLabel();
+      toggle.addEventListener('click',()=>{theme=theme==='dark'?'light':'dark';html.setAttribute('data-theme',theme);setLabel();});
+      const observer=new IntersectionObserver((entries)=>{
+        entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}})
+      },{threshold:.16});
+      document.querySelectorAll('.reveal:not(.visible)').forEach(el=>observer.observe(el));
+    })();
+  </script>
+</body>
+</html>
